@@ -1,7 +1,7 @@
 import prevBtn from "../assets/img/carosuel_prev.png";
 import nextBtn from "../assets/img/carosuel_next.png";
 import backgroundImageDesktop from "../assets/img/bg-paint-1.png";
-import productImageDesktop from "../assets/img/Manuka.png";
+import productImageDesktop from "../assets/img/manuka.png";
 
 const Product = () => {
   return (
